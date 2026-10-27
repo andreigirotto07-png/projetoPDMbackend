@@ -1,0 +1,1 @@
+console.log("Bootcamp Treinos API iniciado!");
