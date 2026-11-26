@@ -182,6 +182,7 @@ export const aiRoutes = async (app: FastifyInstance) => {
             createWorkoutPlan,
           },
           stopWhen: stepCountIs(5),
+          maxRetries: 0,
         });
 
         reply.hijack();
