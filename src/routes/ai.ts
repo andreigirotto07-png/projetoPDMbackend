@@ -73,7 +73,7 @@ IMAGENS DE CAPA (coverImageUrl)
 - Alterne entre as duas opções da categoria para variar as capas.
 - Dias de descanso usem uma imagem da categoria superior.`;
 
-const model = google("gemini-3.5-flash");
+const model = google("gemini-3.5-flash-lite");
 
 export const aiRoutes = async (app: FastifyInstance) => {
   app.withTypeProvider<ZodTypeProvider>().route({
